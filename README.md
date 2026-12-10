@@ -296,6 +296,7 @@ We use this monorepo as a live, open-source exemplar demonstrating how modern en
 | [`news/investing-in-san-francisco`](./recipes/news/investing-in-san-francisco) | Investing in San Francisco | [Read Deep Dive](https://labs.zeroshot.studio/news/investing-in-san-francisco?utm_source=github&utm_medium=repo&utm_campaign=investing-in-san-francisco) | Python 3.11, ZeroLabs Architecture |
 | [`news/get-more-done-in-chrome-with-3-updates-to-skills`](./recipes/news/get-more-done-in-chrome-with-3-updates-to-skills) | Get more done in Chrome with 3 updates to skills | [Read Deep Dive](https://labs.zeroshot.studio/news/get-more-done-in-chrome-with-3-updates-to-skills?utm_source=github&utm_medium=repo&utm_campaign=get-more-done-in-chrome-with-3-updates-to-skills) | Python 3.11, ZeroLabs Architecture |
 | [`news/honoring-human-rights-defenders`](./recipes/news/honoring-human-rights-defenders) | Honoring human rights defenders | [Read Deep Dive](https://labs.zeroshot.studio/news/honoring-human-rights-defenders?utm_source=github&utm_medium=repo&utm_campaign=honoring-human-rights-defenders) | Python 3.11, ZeroLabs Architecture |
+| [`news/our-work-with-the-farm-bureau-to-support-us-farmers`](./recipes/news/our-work-with-the-farm-bureau-to-support-us-farmers) | Our work with the Farm Bureau to support U.S | [Read Deep Dive](https://labs.zeroshot.studio/news/our-work-with-the-farm-bureau-to-support-us-farmers?utm_source=github&utm_medium=repo&utm_campaign=our-work-with-the-farm-bureau-to-support-us-farmers) | Python 3.11, ZeroLabs Architecture |
 
 ---
 

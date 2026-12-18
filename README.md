@@ -306,6 +306,7 @@ We use this monorepo as a live, open-source exemplar demonstrating how modern en
 | [`resources/isolate-parallel-agents-with-git-worktrees`](./recipes/resources/isolate-parallel-agents-with-git-worktrees) | Isolate Parallel Agents With Git Worktrees | [Read Deep Dive](https://labs.zeroshot.studio/resources/isolate-parallel-agents-with-git-worktrees?utm_source=github&utm_medium=repo&utm_campaign=isolate-parallel-agents-with-git-worktrees) | Python 3.11, ZeroLabs Architecture |
 | [`news/perfectted-is-making-ai-everyones-advantage`](./recipes/news/perfectted-is-making-ai-everyones-advantage) | PerfectTed is making AI everyone’s advantage | [Read Deep Dive](https://labs.zeroshot.studio/news/perfectted-is-making-ai-everyones-advantage?utm_source=github&utm_medium=repo&utm_campaign=perfectted-is-making-ai-everyones-advantage) | Python 3.11, ZeroLabs Architecture |
 | [`news/global-post-election-report`](./recipes/news/global-post-election-report) | Global post-election report | [Read Deep Dive](https://labs.zeroshot.studio/news/global-post-election-report?utm_source=github&utm_medium=repo&utm_campaign=global-post-election-report) | Python 3.11, ZeroLabs Architecture |
+| [`news/introducing-embeddinggemma-for-biomedicine`](./recipes/news/introducing-embeddinggemma-for-biomedicine) | Introducing EmbeddingGemma for Biomedicine | [Read Deep Dive](https://labs.zeroshot.studio/news/introducing-embeddinggemma-for-biomedicine?utm_source=github&utm_medium=repo&utm_campaign=introducing-embeddinggemma-for-biomedicine) | Python 3.11, ZeroLabs Architecture |
 
 ---
 

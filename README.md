@@ -317,6 +317,7 @@ We use this monorepo as a live, open-source exemplar demonstrating how modern en
 | [`news/introducing-gpt-live-12-with-full-duplex-video`](./recipes/news/introducing-gpt-live-12-with-full-duplex-video) | Introducing GPT-Live-1.2 with full-duplex video | [Read Deep Dive](https://labs.zeroshot.studio/news/introducing-gpt-live-12-with-full-duplex-video?utm_source=github&utm_medium=repo&utm_campaign=introducing-gpt-live-12-with-full-duplex-video) | Python 3.11, ZeroLabs Architecture |
 | [`news/market-beyond-your-means`](./recipes/news/market-beyond-your-means) | OpenAI Introduces ChatGPT for Marketing | [Read Deep Dive](https://labs.zeroshot.studio/news/market-beyond-your-means?utm_source=github&utm_medium=repo&utm_campaign=market-beyond-your-means) | Python 3.11, ZeroLabs Architecture |
 | [`news/introducing-openai-voyager`](./recipes/news/introducing-openai-voyager) | Introducing OpenAI Voyager | [Read Deep Dive](https://labs.zeroshot.studio/news/introducing-openai-voyager?utm_source=github&utm_medium=repo&utm_campaign=introducing-openai-voyager) | Python 3.11, ZeroLabs Architecture |
+| [`news/gpt-ada-helps-physicists-make-progress-on-decades-old-proble`](./recipes/news/gpt-ada-helps-physicists-make-progress-on-decades-old-proble) | GPT-Ada helps physicists make progress | [Read Deep Dive](https://labs.zeroshot.studio/news/gpt-ada-helps-physicists-make-progress-on-decades-old-proble?utm_source=github&utm_medium=repo&utm_campaign=gpt-ada-helps-physicists-make-progress-on-decades-old-proble) | Python 3.11, ZeroLabs Architecture |
 
 ---
 

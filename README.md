@@ -318,6 +318,7 @@ We use this monorepo as a live, open-source exemplar demonstrating how modern en
 | [`news/market-beyond-your-means`](./recipes/news/market-beyond-your-means) | OpenAI Introduces ChatGPT for Marketing | [Read Deep Dive](https://labs.zeroshot.studio/news/market-beyond-your-means?utm_source=github&utm_medium=repo&utm_campaign=market-beyond-your-means) | Python 3.11, ZeroLabs Architecture |
 | [`news/introducing-openai-voyager`](./recipes/news/introducing-openai-voyager) | Introducing OpenAI Voyager | [Read Deep Dive](https://labs.zeroshot.studio/news/introducing-openai-voyager?utm_source=github&utm_medium=repo&utm_campaign=introducing-openai-voyager) | Python 3.11, ZeroLabs Architecture |
 | [`news/gpt-ada-helps-physicists-make-progress-on-decades-old-proble`](./recipes/news/gpt-ada-helps-physicists-make-progress-on-decades-old-proble) | GPT-Ada helps physicists make progress | [Read Deep Dive](https://labs.zeroshot.studio/news/gpt-ada-helps-physicists-make-progress-on-decades-old-proble?utm_source=github&utm_medium=repo&utm_campaign=gpt-ada-helps-physicists-make-progress-on-decades-old-proble) | Python 3.11, ZeroLabs Architecture |
+| [`news/piloting-a-speed-limit-on-ai-self-improvement`](./recipes/news/piloting-a-speed-limit-on-ai-self-improvement) | Piloting a speed limit on AI self-improvement | [Read Deep Dive](https://labs.zeroshot.studio/news/piloting-a-speed-limit-on-ai-self-improvement?utm_source=github&utm_medium=repo&utm_campaign=piloting-a-speed-limit-on-ai-self-improvement) | Python 3.11, ZeroLabs Architecture |
 
 ---
 

@@ -327,6 +327,7 @@ We use this monorepo as a live, open-source exemplar demonstrating how modern en
 | [`news/opening-an-openai-office-in-canada`](./recipes/news/opening-an-openai-office-in-canada) | Opening an OpenAI Office in Canada | [Read Deep Dive](https://labs.zeroshot.studio/news/opening-an-openai-office-in-canada?utm_source=github&utm_medium=repo&utm_campaign=opening-an-openai-office-in-canada) | Python 3.11, ZeroLabs Architecture |
 | [`news/an-update-on-openais-approach-to-safety-cases`](./recipes/news/an-update-on-openais-approach-to-safety-cases) | An update on OpenAI’s approach to safety cases | [Read Deep Dive](https://labs.zeroshot.studio/news/an-update-on-openais-approach-to-safety-cases?utm_source=github&utm_medium=repo&utm_campaign=an-update-on-openais-approach-to-safety-cases) | Python 3.11, ZeroLabs Architecture |
 | [`news/how-we-got-gemini-back-to-the-frontier`](./recipes/news/how-we-got-gemini-back-to-the-frontier) | How Google got Gemini back to the frontier | [Read Deep Dive](https://labs.zeroshot.studio/news/how-we-got-gemini-back-to-the-frontier?utm_source=github&utm_medium=repo&utm_campaign=how-we-got-gemini-back-to-the-frontier) | Python 3.11, ZeroLabs Architecture |
+| [`news/new-updates-to-synthid-detector`](./recipes/news/new-updates-to-synthid-detector) | New updates to SynthID Detector | [Read Deep Dive](https://labs.zeroshot.studio/news/new-updates-to-synthid-detector?utm_source=github&utm_medium=repo&utm_campaign=new-updates-to-synthid-detector) | Python 3.11, ZeroLabs Architecture |
 
 ---
 
